@@ -1,0 +1,9 @@
+
+============================================================
+Phase 1 complete in 43.9s
+  Total chunks : 27399
+  Train chunks : 22392 (89 speakers)
+  Val chunks   : 2805   (11 speakers)
+  Test chunks  : 2202  (10 speakers)
+  Metadata CSVs: data/metadata_{all,train,val,test}.csv
+============================================================

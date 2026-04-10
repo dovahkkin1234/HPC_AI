@@ -1,0 +1,8 @@
+
+============================================================
+Phase 2 — train split COMPLETE
+  Checkpoints saved : 22392
+  Wall time         : 11739.3s
+  Throughput        : 1.9 checkpoints/sec
+  Checkpoint dir    : C:\Users\shiri\HPC_AI\checkpoints
+============================================================

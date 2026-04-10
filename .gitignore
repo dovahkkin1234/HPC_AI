@@ -1,0 +1,11 @@
+﻿# Large generated files - reproducible from code
+checkpoints/
+data/raw/
+data/processed/
+__pycache__/
+*.zip
+*.tar.gz
+
+# Keep these
+!data/metadata_*.csv
+!saved_models/best_model.pth

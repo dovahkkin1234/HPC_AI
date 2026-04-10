@@ -1,0 +1,159 @@
+2026-03-09 13:27:37,447 | INFO | ============================================================
+2026-03-09 13:27:37,447 | INFO | Phase 1 — Dataset Preprocessing
+2026-03-09 13:27:37,447 | INFO |   Dataset:     custom
+2026-03-09 13:27:37,447 | INFO |   Sample rate: 16000 Hz
+2026-03-09 13:27:37,447 | INFO |   Chunk:       3.0s  Hop: 0.5s
+2026-03-09 13:27:37,447 | INFO |   CPU workers: 16
+2026-03-09 13:27:37,447 | INFO | ============================================================
+2026-03-09 13:27:37,450 | INFO | Found 15 audio files for dataset="custom"
+2026-03-09 13:27:37,450 | INFO | Test mode: processing 15 files only.
+2026-03-09 13:27:37,450 | INFO | Processing 15 files with 16 workers...
+2026-03-09 13:28:47,616 | INFO | Chunks created: 15  |  Errors: 0
+2026-03-09 13:28:47,616 | INFO | 
+============================================================
+Phase 1 complete in 70.2s
+  Total chunks : 15
+  Train chunks : 12 (4 speakers)
+  Val chunks   : 0   (0 speakers)
+  Test chunks  : 3  (1 speakers)
+  Metadata CSVs: data/metadata_{all,train,val,test}.csv
+============================================================
+2026-03-09 13:29:05,478 | INFO | ============================================================
+2026-03-09 13:29:05,478 | INFO | Phase 1 — Dataset Preprocessing
+2026-03-09 13:29:05,478 | INFO |   Dataset:     custom
+2026-03-09 13:29:05,478 | INFO |   Sample rate: 16000 Hz
+2026-03-09 13:29:05,478 | INFO |   Chunk:       3.0s  Hop: 0.5s
+2026-03-09 13:29:05,478 | INFO |   CPU workers: 16
+2026-03-09 13:29:05,479 | INFO | ============================================================
+2026-03-09 13:29:05,479 | INFO | Found 15 audio files for dataset="custom"
+2026-03-09 13:29:05,479 | INFO | Test mode: processing 5 files only.
+2026-03-09 13:29:05,479 | INFO | Processing 5 files with 16 workers...
+2026-03-09 13:29:07,689 | INFO | Chunks created: 5  |  Errors: 0
+2026-03-09 13:29:07,691 | INFO | 
+============================================================
+Phase 1 complete in 2.2s
+  Total chunks : 5
+  Train chunks : 2 (1 speakers)
+  Val chunks   : 0   (0 speakers)
+  Test chunks  : 3  (1 speakers)
+  Metadata CSVs: data/metadata_{all,train,val,test}.csv
+============================================================
+2026-03-09 13:29:44,201 | INFO | ============================================================
+2026-03-09 13:29:44,201 | INFO | Phase 1 — Dataset Preprocessing
+2026-03-09 13:29:44,201 | INFO |   Dataset:     custom
+2026-03-09 13:29:44,201 | INFO |   Sample rate: 16000 Hz
+2026-03-09 13:29:44,201 | INFO |   Chunk:       3.0s  Hop: 0.5s
+2026-03-09 13:29:44,201 | INFO |   CPU workers: 16
+2026-03-09 13:29:44,201 | INFO | ============================================================
+2026-03-09 13:29:44,201 | INFO | Found 15 audio files for dataset="custom"
+2026-03-09 13:29:44,201 | INFO | Test mode: processing 3 files only.
+2026-03-09 13:29:44,201 | INFO | Processing 3 files with 16 workers...
+2026-03-09 13:29:46,374 | INFO | Chunks created: 3  |  Errors: 0
+2026-03-09 13:29:46,375 | INFO | 
+============================================================
+Phase 1 complete in 2.2s
+  Total chunks : 3
+  Train chunks : 0 (0 speakers)
+  Val chunks   : 0   (0 speakers)
+  Test chunks  : 3  (1 speakers)
+  Metadata CSVs: data/metadata_{all,train,val,test}.csv
+============================================================
+2026-03-09 13:30:22,221 | INFO | ============================================================
+2026-03-09 13:30:22,221 | INFO | Phase 1 — Dataset Preprocessing
+2026-03-09 13:30:22,221 | INFO |   Dataset:     custom
+2026-03-09 13:30:22,221 | INFO |   Sample rate: 16000 Hz
+2026-03-09 13:30:22,221 | INFO |   Chunk:       3.0s  Hop: 0.5s
+2026-03-09 13:30:22,221 | INFO |   CPU workers: 16
+2026-03-09 13:30:22,221 | INFO | ============================================================
+2026-03-09 13:30:22,223 | INFO | Found 15 audio files for dataset="custom"
+2026-03-09 13:30:22,223 | INFO | Test mode: processing 3 files only.
+2026-03-09 13:30:22,223 | INFO | Processing 3 files with 16 workers...
+2026-03-09 13:30:24,342 | INFO | Chunks created: 3  |  Errors: 0
+2026-03-09 13:30:24,342 | INFO | 
+============================================================
+Phase 1 complete in 2.1s
+  Total chunks : 3
+  Train chunks : 0 (0 speakers)
+  Val chunks   : 0   (0 speakers)
+  Test chunks  : 3  (1 speakers)
+  Metadata CSVs: data/metadata_{all,train,val,test}.csv
+============================================================
+2026-03-09 13:32:18,220 | INFO | ============================================================
+2026-03-09 13:32:18,220 | INFO | Phase 1 — Dataset Preprocessing
+2026-03-09 13:32:18,220 | INFO |   Dataset:     custom
+2026-03-09 13:32:18,220 | INFO |   Sample rate: 16000 Hz
+2026-03-09 13:32:18,220 | INFO |   Chunk:       3.0s  Hop: 0.5s
+2026-03-09 13:32:18,220 | INFO |   CPU workers: 16
+2026-03-09 13:32:18,220 | INFO | ============================================================
+2026-03-09 13:32:18,220 | INFO | Found 15 audio files for dataset="custom"
+2026-03-09 13:32:18,220 | INFO | Test mode: processing 15 files only.
+2026-03-09 13:32:18,220 | INFO | Processing 15 files with 16 workers...
+2026-03-09 13:32:22,077 | INFO | Chunks created: 15  |  Errors: 0
+2026-03-09 13:32:22,078 | INFO | 
+============================================================
+Phase 1 complete in 3.9s
+  Total chunks : 15
+  Train chunks : 12 (4 speakers)
+  Val chunks   : 0   (0 speakers)
+  Test chunks  : 3  (1 speakers)
+  Metadata CSVs: data/metadata_{all,train,val,test}.csv
+============================================================
+2026-03-09 13:47:29,990 | INFO | ============================================================
+2026-03-09 13:47:29,990 | INFO | Phase 1 — Dataset Preprocessing
+2026-03-09 13:47:29,990 | INFO |   Dataset:     custom
+2026-03-09 13:47:29,990 | INFO |   Sample rate: 16000 Hz
+2026-03-09 13:47:29,990 | INFO |   Chunk:       3.0s  Hop: 0.5s
+2026-03-09 13:47:29,991 | INFO |   CPU workers: 16
+2026-03-09 13:47:29,991 | INFO | ============================================================
+2026-03-09 13:47:29,995 | INFO | Found 1015 audio files for dataset="custom"
+2026-03-09 13:47:29,997 | INFO | Processing 1015 files with 16 workers...
+2026-03-09 13:47:34,175 | INFO | Chunks created: 1015  |  Errors: 0
+2026-03-09 13:47:34,182 | INFO | 
+============================================================
+Phase 1 complete in 4.2s
+  Total chunks : 1015
+  Train chunks : 832 (41 speakers)
+  Val chunks   : 100   (5 speakers)
+  Test chunks  : 83  (4 speakers)
+  Metadata CSVs: data/metadata_{all,train,val,test}.csv
+============================================================
+2026-04-07 08:34:39,130 | INFO | ============================================================
+2026-04-07 08:34:39,135 | INFO | Phase 1 — Dataset Preprocessing
+2026-04-07 08:34:39,135 | INFO |   Dataset:     vctk
+2026-04-07 08:34:39,135 | INFO |   Sample rate: 16000 Hz
+2026-04-07 08:34:39,135 | INFO |   Chunk:       3.0s  Hop: 0.5s
+2026-04-07 08:34:39,135 | INFO |   CPU workers: 16
+2026-04-07 08:34:39,135 | INFO | ============================================================
+2026-04-07 08:34:39,721 | INFO | Found 44455 audio files for dataset="vctk"
+2026-04-07 08:34:39,724 | INFO | Test mode: processing 10 files only.
+2026-04-07 08:34:39,724 | INFO | Processing 10 files with 16 workers...
+2026-04-07 08:34:51,201 | INFO | Chunks created: 14  |  Errors: 0
+2026-04-07 08:34:51,201 | WARNING | Only 1 speakers — all assigned to train.
+2026-04-07 08:34:51,207 | INFO | 
+============================================================
+Phase 1 complete in 12.1s
+  Total chunks : 14
+  Train chunks : 14 (1 speakers)
+  Val chunks   : 0   (0 speakers)
+  Test chunks  : 0  (0 speakers)
+  Metadata CSVs: data/metadata_{all,train,val,test}.csv
+============================================================
+2026-04-07 08:35:02,846 | INFO | ============================================================
+2026-04-07 08:35:02,846 | INFO | Phase 1 — Dataset Preprocessing
+2026-04-07 08:35:02,846 | INFO |   Dataset:     vctk
+2026-04-07 08:35:02,846 | INFO |   Sample rate: 16000 Hz
+2026-04-07 08:35:02,846 | INFO |   Chunk:       3.0s  Hop: 0.5s
+2026-04-07 08:35:02,846 | INFO |   CPU workers: 16
+2026-04-07 08:35:02,846 | INFO | ============================================================
+2026-04-07 08:35:03,442 | INFO | Found 44455 audio files for dataset="vctk"
+2026-04-07 08:35:03,443 | INFO | Processing 44455 files with 16 workers...
+2026-04-07 08:35:46,485 | INFO | Chunks created: 27399  |  Errors: 0
+2026-04-07 08:35:46,699 | INFO | 
+============================================================
+Phase 1 complete in 43.9s
+  Total chunks : 27399
+  Train chunks : 22392 (89 speakers)
+  Val chunks   : 2805   (11 speakers)
+  Test chunks  : 2202  (10 speakers)
+  Metadata CSVs: data/metadata_{all,train,val,test}.csv
+============================================================

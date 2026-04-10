@@ -1,0 +1,10 @@
+{
+  "n_checkpoints": 27399,
+  "n_valid": 27399,
+  "n_invalid": 0,
+  "total_frames": 8247099,
+  "total_size_mb": 7884.418,
+  "read_throughput_fps": 157.3,
+  "frame_throughput": 47357.0,
+  "n_speakers": 110
+}

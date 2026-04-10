@@ -1,0 +1,8 @@
+
+============================================================
+Phase 2 — val split COMPLETE
+  Checkpoints saved : 2805
+  Wall time         : 1507.0s
+  Throughput        : 1.9 checkpoints/sec
+  Checkpoint dir    : C:\Users\shiri\HPC_AI\checkpoints
+============================================================

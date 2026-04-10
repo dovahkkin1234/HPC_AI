@@ -1,0 +1,14 @@
+
+ACCURACY REPORT
+===============
+Dataset      : VCTK (109 speakers, real speech)
+Test samples : 2202
+Target       : log-mel mean + log-mel std across all frames, shape (80,)
+
+LSTM  RMSE       : 0.0029    (target < 0.05)  PASS
+LSTM  MAE        : 0.0018    (target < 0.03)  PASS
+LSTM  Cosine Sim : 0.9039    (target > 0.9)  PASS
+LSTM  R2 Score   : 0.5172    (target > 0.85)  FAIL
+
+Ridge RMSE       : 0.0018
+LSTM vs Ridge    : -61.5%  (target > 15.0%)  FAIL

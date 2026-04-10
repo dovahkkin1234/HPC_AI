@@ -1,0 +1,50 @@
+{
+  "cpu": {
+    "1": {
+      "files_per_sec": 1017.23,
+      "total_sec": 0.197
+    },
+    "4": {
+      "files_per_sec": 1052.77,
+      "total_sec": 0.19
+    },
+    "8": {
+      "files_per_sec": 740.51,
+      "total_sec": 0.27
+    },
+    "16": {
+      "files_per_sec": 393.7,
+      "total_sec": 0.508
+    }
+  },
+  "gpu": {
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "total_vram": 8.55,
+    "results": {
+      "64": {
+        "segments_per_sec": 133357.2,
+        "vram_gb": 0.052,
+        "ms_per_iter": 0.48,
+        "safe": true
+      },
+      "128": {
+        "segments_per_sec": 126568.3,
+        "vram_gb": 0.105,
+        "ms_per_iter": 1.01,
+        "safe": true
+      },
+      "256": {
+        "segments_per_sec": 135785.4,
+        "vram_gb": 0.209,
+        "ms_per_iter": 1.89,
+        "safe": true
+      },
+      "512": {
+        "segments_per_sec": 136140.2,
+        "vram_gb": 0.415,
+        "ms_per_iter": 3.76,
+        "safe": true
+      }
+    }
+  }
+}
